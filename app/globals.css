@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dark: #0f1e28;
+  --dark-card: #1b2a36;
+  --primary: #16a34a;
+  --danger: #e53935;
+  --glass: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  @apply bg-dark text-white antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Global selects match dark trading theme */
+select {
+  background-color: #111c25;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+select:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.65);
+  border-color: rgba(22, 163, 74, 0.8);
+}
+
+option {
+  background-color: #111c25;
+  color: #ffffff;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark-card);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--glass);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
